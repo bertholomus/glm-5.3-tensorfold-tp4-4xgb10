@@ -1,5 +1,7 @@
 # GLM-5.3 on 4× DGX Spark (GB10) — TensorFold TP4 recipe
 
+![GLM-5.3, 3.0 bpw on TP4 over 4× DGX Spark: 33–39 tok/s for one session, ~64 tok/s total for 4 sessions, 402 tok/s prefill, 1M tokens of context](docs/card.svg)
+
 **BertholomusAI recipe for the full GLM-5.3 (zai-org/GLM-5.3, 753B, `glm_moe_dsa`; not the Flash model) on four
 NVIDIA DGX Spark / GB10 nodes, tensor-parallel 4, served by [TensorFold](https://github.com/ashhart/TensorFold).**
 
